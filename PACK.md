@@ -42,7 +42,8 @@ These are standing, said more than once. A design that breaks one comes back.
 - Controls never cover the drawing. The canvas is the point of the app.
 - An empty area is a question to answer, not to fill: say what earns the space, or remove it.
 - Touch targets 44 points. Icon-only controls carry a spoken name.
-- Real content: real board names of believable length, one very long title, one empty state.
+- Real content: real board names of believable length, one very long title, one empty state,
+  and what is shown when the thing fails.
 
 ## 4. Work in Paper without waste
 
@@ -57,7 +58,9 @@ These are standing, said more than once. A design that breaks one comes back.
 Only 3 sessions in 24 had someone check the design before the person saw it. Do it every time.
 
 - Hand reviewer.md from this pack, your artboards and the "Today" photographs to a fresh
-  agent that has not seen your reasoning. Fix what it finds, or say why not.
+  agent that has not seen your reasoning. Fix what it finds. Where you disagree with it, do
+  not settle it yourself: show the person both, in one line each.
+- Look at every artboard once more after the last fix. Never show one you have not seen.
 - Check yourself: the long title does not overflow; nothing is clipped at 390 wide; every
   colour is a token; every rule in part 3 holds.
 

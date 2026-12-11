@@ -22,8 +22,9 @@ truth, in src/client: styles.css, settings_page.css, home_page.css.
 ## A sheet over the page
 
 - A dialog in the middle on iPad, from the bottom on a phone, at most about 30 to 34 rem wide.
-- Its title is the name of the thing it is about. Its last line is one action on the right,
-  usually "Done".
+- Its title is the name of the thing it is about.
+- A sheet that is one choice from a list closes on the choice, with no button. A sheet with
+  several things to set ends with one action on the right, "Done".
 - A sheet does one thing. Two things are two sheets.
 
 ## A menu under a row
